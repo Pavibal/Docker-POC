@@ -1,0 +1,7 @@
+spring.application.name=dockerProject
+spring.datasource.url=jdbc:mysql://host.docker.internal:3306/newdocker
+spring.datasource.username=root
+spring.datasource.password=admin
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
